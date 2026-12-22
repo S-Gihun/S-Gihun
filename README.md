@@ -22,22 +22,6 @@
 
 <br/>
 
-### Projects
-
-**[JevE](https://github.com/JevExplore)** | 관계 그래프로 추천 근거를 보여주는 인재 검색 서비스 | `2026.11 - 2026.12`
-
-**[명탐정 VeRo](https://github.com/SKALA-AI-Agent-Capstone)** | 화장품 광고의 위반 소지 문구를 찾아 수정안을 제시하는 AI | `2026.10`
-
-**[Tutti](https://github.com/Project-Tutti/tutti-frontend)** | MIDI에 AI가 새 악기 파트를 만들어 주는 악보 · 재생 웹 서비스 | `2025.09 - 2026.05`
-
-**[PickHabju](https://github.com/summitBandWeb/pick-habju-frontend)** | 밴드 합주실 검색 · 예약 플랫폼 | `2025.04 - 2026.02`
-
-**[HaRu](https://github.com/HaRu-Developers/haru-web)** | 소규모 팀을 위한 올인원 운영 관리 플랫폼, UMC 8기 데모데이 장려상 | `2025.03 - 2025.08`
-
-**[HomeMaster](https://github.com/UMC-Master/frontend)** | 1인 가구 자취 커뮤니티, UMC 7기 데모데이 우수상 | `2024.09 - 2025.02`
-
-<br/>
-
 ### Certificates
 
 **Engineer Information Processing** | *Human Resources Development Service of Korea* | `2026.06`
