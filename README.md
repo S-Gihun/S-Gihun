@@ -6,7 +6,6 @@
 
 ***Software Engineer, Frontend Developer***
 
-<br/>
 
 ### Career
 
